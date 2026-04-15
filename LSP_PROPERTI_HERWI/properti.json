@@ -1,0 +1,30 @@
+[
+    {
+        "id": 1775088608,
+        "nama": "poiu",
+        "foto": "https://onlinejpgtools.com/images/examples-onlinejpgtools/mountains-near-water-better-quality.jpg",
+        "jenis": "Rumah",
+        "status": "Terjual"
+    },
+    {
+        "id": 1775089291,
+        "nama": "kacong",
+        "foto": "https://onlinejpgtools.com/images/examples-onlinejpgtools/mountains-near-water-better-quality.jpg",
+        "jenis": "Tanah",
+        "status": "Tersedia"
+    },
+    {
+        "id": 1775089614,
+        "nama": "kacong",
+        "foto": "https://onlinejpgtools.com/images/examples-onlinejpgtools/mountains-near-water-better-quality.jpg",
+        "jenis": "Ruko",
+        "status": "Terjual"
+    },
+    {
+        "id": 1775091314,
+        "nama": "Tanah",
+        "foto": "https://onlinejpgtools.com/images/examples-onlinejpgtools/mountains-near-water-better-quality.jpg",
+        "jenis": "Tanah",
+        "status": "Tersedia"
+    }
+]
